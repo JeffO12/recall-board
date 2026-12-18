@@ -1,0 +1,3 @@
+Recall Board starter kit · version 0.1
+
+Permission is granted free of charge to anyone to use, copy, modify, share and redistribute the original code, templates, documentation and fictional examples in this kit, including for commercial use. Keep this notice with copies or substantial portions. The kit is provided as is, without warranty. This permission does not cover third-party materials linked from the website or any user's private data.
